@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="hw3_scene">
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <!-- Four tagged objects -->
+    <include>
+      <uri>model://hw3_yellow_container</uri>
+      <name>hw3_yellow_container</name>
+      <pose>0.9040 -0.3250 0.2750 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://hw3_green_sphere</uri>
+      <name>hw3_green_sphere</name>
+      <pose>0.7140 -0.9470 0.2000 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://hw3_blue_cylinder</uri>
+      <name>hw3_blue_cylinder</name>
+      <pose>0.5100 -1.6160 0.2000 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://hw3_red_box</uri>
+      <name>hw3_red_box</name>
+      <pose>0.3200 -2.2380 0.1750 0 0 0</pose>
+    </include>
+
+    <!-- Four AprilTags -->
+    <include>
+      <uri>model://hw3_tag_0</uri>
+      <name>hw3_tag_0</name>
+      <pose>0.6780 -0.3250 0.3200 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://hw3_tag_1</uri>
+      <name>hw3_tag_1</name>
+      <pose>0.4940 -0.9470 0.3200 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://hw3_tag_2</uri>
+      <name>hw3_tag_2</name>
+      <pose>0.3300 -1.6160 0.3200 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://hw3_tag_3</uri>
+      <name>hw3_tag_3</name>
+      <pose>0.1250 -2.2380 0.3000 0 0 0</pose>
+    </include>
+
+    <!-- Billboard -->
+    <include>
+      <uri>model://hw3_dog_billboard</uri>
+      <name>hw3_dog_billboard</name>
+      <pose>0.5000 0.6500 0.5500 0 0 0</pose>
+    </include>
+  </world>
+</sdf>
