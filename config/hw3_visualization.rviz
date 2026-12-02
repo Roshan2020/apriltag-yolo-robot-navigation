@@ -1,0 +1,80 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+  - Class: rviz/Views
+    Name: Views
+
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: base_link
+    Frame Rate: 15
+  Displays:
+    - Class: rviz/Grid
+      Enabled: true
+      Name: Grid
+      Cell Size: 1
+      Plane: XY
+      Color: 160; 160; 160
+      Alpha: 0.5
+
+    - Class: rviz/RobotModel
+      Enabled: true
+      Name: RobotModel
+      Robot Description: robot_description
+      Visual Enabled: true
+      Collision Enabled: false
+
+    - Class: rviz/TF
+      Enabled: true
+      Name: TF
+      Show Arrows: false
+      Show Axes: false
+      Show Names: false
+
+    - Class: rviz/Image
+      Enabled: true
+      Name: Raw Camera
+      Image Topic: /camera/rgb/image_raw
+      Transport Hint: raw
+
+    - Class: rviz/Image
+      Enabled: true
+      Name: AprilTag Detections
+      Image Topic: /tag_detections_image
+      Transport Hint: raw
+
+    - Class: rviz/Image
+      Enabled: true
+      Name: YOLO Detections
+      Image Topic: /yolo/detections_image
+      Transport Hint: raw
+
+  Enabled: true
+  Global Status: {}
+
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/FocusCamera
+    - Class: rviz/Measure
+    - Class: rviz/SetInitialPose
+    - Class: rviz/SetGoal
+
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 1.5
+      Focal Point:
+        X: 0.0
+        Y: 0.0
+        Z: 0.0
+      Name: Current View
+      Pitch: 0.7
+      Yaw: 0.8
+
+Window Geometry:
+  Height: 900
+  Width: 1400
