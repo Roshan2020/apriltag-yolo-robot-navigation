@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="hw3_coco_objects">
+    <static>true</static>
+
+    <!-- CHAIR: tag ID 0 -->
+    <link name="chair_seat">
+      <pose>-0.75 -0.50 0.45 0 0 0</pose>
+      <visual name="seat">
+        <geometry><box><size>0.30 0.40 0.07</size></box></geometry>
+        <material><ambient>0.45 0.20 0.08 1</ambient><diffuse>0.45 0.20 0.08 1</diffuse></material>
+      </visual>
+    </link>
+    <link name="chair_back">
+      <pose>-0.88 -0.50 0.72 0 0 0</pose>
+      <visual name="back">
+        <geometry><box><size>0.07 0.40 0.48</size></box></geometry>
+        <material><ambient>0.45 0.20 0.08 1</ambient><diffuse>0.45 0.20 0.08 1</diffuse></material>
+      </visual>
+    </link>
+    <link name="chair_legs">
+      <pose>-0.75 -0.50 0.22 0 0 0</pose>
+      <visual name="legs">
+        <geometry><box><size>0.28 0.36 0.44</size></box></geometry>
+        <material><ambient>0.25 0.12 0.05 1</ambient><diffuse>0.25 0.12 0.05 1</diffuse></material>
+      </visual>
+    </link>
+
+    <!-- BOTTLE: tag ID 1 -->
+    <link name="bottle_body">
+      <pose>-0.75 -0.75 0.15 0 0 0</pose>
+      <visual name="body">
+        <geometry><cylinder><radius>0.055</radius><length>0.30</length></cylinder></geometry>
+        <material><ambient>0.05 0.35 0.12 1</ambient><diffuse>0.05 0.65 0.18 1</diffuse></material>
+      </visual>
+    </link>
+    <link name="bottle_neck">
+      <pose>-0.75 -0.75 0.33 0 0 0</pose>
+      <visual name="neck">
+        <geometry><cylinder><radius>0.025</radius><length>0.08</length></cylinder></geometry>
+        <material><ambient>0.05 0.35 0.12 1</ambient><diffuse>0.05 0.65 0.18 1</diffuse></material>
+      </visual>
+    </link>
+
+    <!-- POTTED PLANT: tag ID 2 -->
+    <link name="plant_pot">
+      <pose>-0.75 -0.25 0.12 0 0 0</pose>
+      <visual name="pot">
+        <geometry><cylinder><radius>0.12</radius><length>0.24</length></cylinder></geometry>
+        <material><ambient>0.45 0.18 0.06 1</ambient><diffuse>0.65 0.25 0.08 1</diffuse></material>
+      </visual>
+    </link>
+    <link name="plant_foliage">
+      <pose>-0.75 -0.25 0.43 0 0 0</pose>
+      <visual name="leaves">
+        <geometry><sphere><radius>0.19</radius></sphere></geometry>
+        <material><ambient>0.05 0.35 0.05 1</ambient><diffuse>0.10 0.65 0.08 1</diffuse></material>
+      </visual>
+    </link>
+
+    <!-- TELEVISION: tag ID 3 -->
+    <link name="tv_screen">
+      <pose>0.35 -0.50 0.38 0 0 0</pose>
+      <visual name="screen">
+        <geometry><box><size>0.08 0.52 0.38</size></box></geometry>
+        <material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material>
+      </visual>
+    </link>
+    <link name="tv_base">
+      <pose>0.35 -0.50 0.08 0 0 0</pose>
+      <visual name="base">
+        <geometry><box><size>0.16 0.30 0.04</size></box></geometry>
+        <material><ambient>0.12 0.12 0.12 1</ambient><diffuse>0.12 0.12 0.12 1</diffuse></material>
+      </visual>
+    </link>
+
+  </model>
+</sdf>

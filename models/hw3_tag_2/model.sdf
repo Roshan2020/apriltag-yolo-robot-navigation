@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="hw3_tag_2">
+    <static>true</static>
+    <link name="marker_link">
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.002 0.16 0.16</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.002 0.16 0.16</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://hw3_tag_2/materials/scripts</uri>
+            <uri>model://hw3_tag_2/materials/textures</uri>
+            <name>AprilTag/Tag2</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

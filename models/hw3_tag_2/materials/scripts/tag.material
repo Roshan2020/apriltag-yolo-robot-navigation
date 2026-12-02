@@ -1,0 +1,14 @@
+material AprilTag/Tag2
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_2.png
+      }
+    }
+  }
+}

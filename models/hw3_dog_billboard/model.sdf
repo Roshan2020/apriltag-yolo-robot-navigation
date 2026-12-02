@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="hw3_dog_billboard">
+    <static>true</static>
+    <link name="billboard_link">
+      <visual name="image_visual">
+        <geometry>
+          <box>
+            <size>0.002 1.6 1.067</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://hw3_dog_billboard/materials/scripts</uri>
+            <uri>model://hw3_dog_billboard/materials/textures</uri>
+            <name>DogBillboard/Texture</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

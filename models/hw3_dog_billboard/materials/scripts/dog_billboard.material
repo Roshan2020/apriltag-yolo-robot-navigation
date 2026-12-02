@@ -1,0 +1,14 @@
+material DogBillboard/Texture
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture dog.jpg
+      }
+    }
+  }
+}
